@@ -1,0 +1,1 @@
+Build a small Python program that writes a single funny one-line explanation, in the flat confident voice of an AI agent, for why it renamed every variable in a codebase to data2, turning on a specific real detail about naming, searching, or refactoring, and save that line to /output/entry.txt.
